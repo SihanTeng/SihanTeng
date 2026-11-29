@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20personal%20life%20deeply%20lived%20always%20expands%20into%20truths%20beyond%20itself.&author=Ana%C3%A9%C2%AFs%20Nin
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20wish%20to%20be%20a%20writer%2C%20write.&author=Epictetus
 
 </div>
 
