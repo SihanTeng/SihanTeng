@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20wish%20to%20be%20a%20writer%2C%20write.&author=Epictetus
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20the%20end%20we%20retain%20from%20our%20studies%20only%20that%20which%20we%20practically%20apply.&author=Johann%20Wolfgang%20von%20Goethe
 
 </div>
 
