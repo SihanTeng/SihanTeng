@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=In%20the%20end%20we%20retain%20from%20our%20studies%20only%20that%20which%20we%20practically%20apply.&author=Johann%20Wolfgang%20von%20Goethe
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Be%20glad%20of%20life%20because%20it%20gives%20you%20the%20chance%20to%20love%2C%20to%20work%2C%20to%20play%2C%20and%20to%20look%20up%20at%20the%20stars.&author=Henry%20van%20Dyke%20Jr.
 
 </div>
 
