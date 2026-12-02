@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Be%20glad%20of%20life%20because%20it%20gives%20you%20the%20chance%20to%20love%2C%20to%20work%2C%20to%20play%2C%20and%20to%20look%20up%20at%20the%20stars.&author=Henry%20van%20Dyke%20Jr.
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20think%20and%20that%20is%20all%20that%20I%20am.&author=Wayne%20Dyer
 
 </div>
 
