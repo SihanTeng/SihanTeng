@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20think%20and%20that%20is%20all%20that%20I%20am.&author=Wayne%20Dyer
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Honesty%20is%20the%20best%20policy.&author=Benjamin%20Franklin
 
 </div>
 
