@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Honesty%20is%20the%20best%20policy.&author=Benjamin%20Franklin
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20can%27t%20blame%20gravity%20for%20falling%20in%20love.&author=Albert%20Einstein
 
 </div>
 
