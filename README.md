@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20can%27t%20blame%20gravity%20for%20falling%20in%20love.&author=Albert%20Einstein
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Life%20is%20what%20happens%20while%20you%20are%20making%20other%20plans.&author=John%20Lennon
 
 </div>
 
