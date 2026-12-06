@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Life%20is%20what%20happens%20while%20you%20are%20making%20other%20plans.&author=John%20Lennon
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Don%27t%20cry%20because%20it%27s%20over.%20Smile%20because%20it%20happened.&author=Dr.%20Seuss
 
 </div>
 
