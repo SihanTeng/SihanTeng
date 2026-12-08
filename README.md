@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Sweet%20is%20the%20memory%20of%20distant%20friends%21%20Like%20the%20mellow%20rays%20of%20the%20departing%20sun%2C%20it%20falls%20tenderly%2C%20yet%20sadly%2C%20on%20the%20heart.&author=Washington%20Irving
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20are%20important%20enough%20to%20ask%20and%20you%20are%20blessed%20enough%20to%20receive%20back.&author=Wayne%20Dyer
 
 </div>
 
