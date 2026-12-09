@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=You%20are%20important%20enough%20to%20ask%20and%20you%20are%20blessed%20enough%20to%20receive%20back.&author=Wayne%20Dyer
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Your%20big%20opportunity%20may%20be%20right%20where%20you%20are%20now.&author=Napoleon%20Hill
 
 </div>
 
