@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Your%20big%20opportunity%20may%20be%20right%20where%20you%20are%20now.&author=Napoleon%20Hill
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Consult%20not%20your%20fears%20but%20your%20hopes%20and%20your%20dreams.%20Think%20not%20about%20your%20frustrations%2C%20but%20about%20your%20unfulfilled%20potential.%20Concern%20yourself%20not%20w&author=Pope%20John%20XXIII
 
 </div>
 
