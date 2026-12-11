@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Consult%20not%20your%20fears%20but%20your%20hopes%20and%20your%20dreams.%20Think%20not%20about%20your%20frustrations%2C%20but%20about%20your%20unfulfilled%20potential.%20Concern%20yourself%20not%20w&author=Pope%20John%20XXIII
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Feeling%20and%20longing%20are%20the%20motive%20forces%20behind%20all%20human%20endeavor%20and%20human%20creations.&author=Albert%20Einstein
 
 </div>
 
