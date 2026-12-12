@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Feeling%20and%20longing%20are%20the%20motive%20forces%20behind%20all%20human%20endeavor%20and%20human%20creations.&author=Albert%20Einstein
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%20is%20not%20fair%20to%20ask%20of%20others%20what%20you%20are%20unwilling%20to%20do%20yourself.&author=Eleanor%20Roosevelt
 
 </div>
 
