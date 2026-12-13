@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%20is%20not%20fair%20to%20ask%20of%20others%20what%20you%20are%20unwilling%20to%20do%20yourself.&author=Eleanor%20Roosevelt
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20way%20to%20make%20sense%20out%20of%20change%20is%20to%20plunge%20into%20it%2C%20move%20with%20it%2C%20and%20join%20the%20dance.&author=Alan%20Watts
 
 </div>
 
