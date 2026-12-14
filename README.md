@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20only%20way%20to%20make%20sense%20out%20of%20change%20is%20to%20plunge%20into%20it%2C%20move%20with%20it%2C%20and%20join%20the%20dance.&author=Alan%20Watts
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%20is%20nothing%20on%20this%20earth%20more%20to%20be%20prized%20than%20true%20friendship.&author=Thomas%20Aquinas
 
 </div>
 
