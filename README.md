@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%20is%20nothing%20on%20this%20earth%20more%20to%20be%20prized%20than%20true%20friendship.&author=Thomas%20Aquinas
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20love%20life%2C%20don%27t%20waste%20time%2C%20for%20time%20is%20what%20life%20is%20made%20up%20of.&author=Bruce%20Lee
 
 </div>
 
