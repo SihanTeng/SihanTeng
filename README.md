@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=If%20you%20love%20life%2C%20don%27t%20waste%20time%2C%20for%20time%20is%20what%20life%20is%20made%20up%20of.&author=Bruce%20Lee
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Freedom%20is%20the%20right%20to%20live%20as%20we%20wish.&author=Epictetus
 
 </div>
 
