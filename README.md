@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Freedom%20is%20the%20right%20to%20live%20as%20we%20wish.&author=Epictetus
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%20is%20no%20use%20saying%2C%20%27We%20are%20doing%20our%20best.%27%20You%20have%20got%20to%20succeed%20in%20doing%20what%20is%20necessary.&author=Winston%20Churchill
 
 </div>
 
