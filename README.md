@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=It%20is%20no%20use%20saying%2C%20%27We%20are%20doing%20our%20best.%27%20You%20have%20got%20to%20succeed%20in%20doing%20what%20is%20necessary.&author=Winston%20Churchill
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=When%20you%20dance%2C%20your%20purpose%20is%20not%20to%20get%20to%20a%20certain%20place%20on%20the%20floor.%20It%27s%20to%20enjoy%20each%20step%20along%20the%20way.&author=Wayne%20Dyer
 
 </div>
 
