@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=When%20you%20dance%2C%20your%20purpose%20is%20not%20to%20get%20to%20a%20certain%20place%20on%20the%20floor.%20It%27s%20to%20enjoy%20each%20step%20along%20the%20way.&author=Wayne%20Dyer
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20want%20to%20be%20what%20one%20can%20be%20is%20purpose%20in%20life.&author=Cynthia%20Ozick
 
 </div>
 
