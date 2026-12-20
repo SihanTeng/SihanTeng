@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=To%20want%20to%20be%20what%20one%20can%20be%20is%20purpose%20in%20life.&author=Cynthia%20Ozick
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Speak%20when%20you%20are%20angry%2C%20and%20you%20will%20make%20the%20best%20speech%20you%20will%20ever%20regret.&author=Ambrose%20Bierce
 
 </div>
 
