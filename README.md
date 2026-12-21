@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Speak%20when%20you%20are%20angry%2C%20and%20you%20will%20make%20the%20best%20speech%20you%20will%20ever%20regret.&author=Ambrose%20Bierce
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20best%20argument%20against%20democracy%20is%20a%20five-minute%20conversation%20with%20the%20average%20voter.&author=Winston%20Churchill
 
 </div>
 
