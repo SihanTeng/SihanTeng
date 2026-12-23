@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20doctor%20of%20the%20future%20will%20give%20no%20medicine%2C%20but%20will%20interest%20her%20or%20his%20patients%20in%20the%20care%20of%20the%20human%20frame%2C%20in%20a%20proper%20diet%2C%20and%20in%20the%20cau&author=Thomas%20Edison
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20road%20of%20excess%20leads%20to%20the%20palace%20of%20wisdom.&author=William%20Blake
 
 </div>
 
