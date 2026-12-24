@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=The%20road%20of%20excess%20leads%20to%20the%20palace%20of%20wisdom.&author=William%20Blake
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%27ll%20prepare%20and%20someday%20my%20chance%20will%20come.&author=Abraham%20Lincoln
 
 </div>
 
