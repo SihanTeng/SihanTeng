@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%27ll%20prepare%20and%20someday%20my%20chance%20will%20come.&author=Abraham%20Lincoln
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Our%20lives%20are%20the%20only%20meaningful%20expression%20of%20what%20we%20believe%20and%20in%20Whom%20we%20believe.%20And%20the%20only%20real%20wealth%2C%20for%20any%20of%20us%2C%20lies%20in%20our%20faith.&author=Gordon%20Hinckley
 
 </div>
 
