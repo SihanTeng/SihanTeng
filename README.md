@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Our%20lives%20are%20the%20only%20meaningful%20expression%20of%20what%20we%20believe%20and%20in%20Whom%20we%20believe.%20And%20the%20only%20real%20wealth%2C%20for%20any%20of%20us%2C%20lies%20in%20our%20faith.&author=Gordon%20Hinckley
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20am%20not%20the%20first%20Buddha%20who%20came%20upon%20Earth%2C%20nor%20shall%20I%20be%20the%20last.%20In%20due%20time%2C%20another%20Buddha%20will%20arise%20in%20the%20world%20-%20a%20Holy%20One%2C%20a%20supremely%20&author=The%20Buddha
 
 </div>
 
