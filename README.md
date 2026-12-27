@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20am%20not%20the%20first%20Buddha%20who%20came%20upon%20Earth%2C%20nor%20shall%20I%20be%20the%20last.%20In%20due%20time%2C%20another%20Buddha%20will%20arise%20in%20the%20world%20-%20a%20Holy%20One%2C%20a%20supremely%20&author=The%20Buddha
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%20are%20three%20classes%20of%20men%3B%20lovers%20of%20wisdom%2C%20lovers%20of%20honor%2C%20and%20lovers%20of%20gain.&author=Plato
 
 </div>
 
