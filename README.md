@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=There%20are%20three%20classes%20of%20men%3B%20lovers%20of%20wisdom%2C%20lovers%20of%20honor%2C%20and%20lovers%20of%20gain.&author=Plato
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=When%20I%20let%20go%20of%20what%20I%20am%2C%20I%20become%20what%20I%20might%20be.&author=Laozi
 
 </div>
 
