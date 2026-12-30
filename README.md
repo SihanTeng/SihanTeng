@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=I%20gave%20my%20life%20to%20become%20the%20person%20I%20am%20right%20now.%20Was%20it%20worth%20it%3F&author=Richard%20Bach
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20man%20is%20great%20by%20deeds%2C%20not%20by%20birth.&author=Chanakya
 
 </div>
 
