@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20man%20is%20great%20by%20deeds%2C%20not%20by%20birth.&author=Chanakya
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=A%20wise%20person%20should%20be%20urgently%20moved%20on%20occasions%20that%20make%20for%20urgency.&author=The%20Buddha
 
 </div>
 
