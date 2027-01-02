@@ -63,7 +63,7 @@
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=Don%27t%20turn%20away%20from%20possible%20futures%20before%20you%27re%20certain%20you%20don%27t%20have%20anything%20to%20learn%20from%20them.&author=Richard%20Bach
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=God%20always%20takes%20the%20simplest%20way.&author=Albert%20Einstein
 
 </div>
 
